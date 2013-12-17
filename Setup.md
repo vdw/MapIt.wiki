@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/vdw/Tabslet/wiki/_pages)
+[Table of Contents](https://github.com/vdw/MapIt/wiki/_pages)
 
 ## Setup instructions
 
