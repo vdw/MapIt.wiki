@@ -2,5 +2,5 @@
 ### The "_route_" event
 * Show directions
 ```javascript 
-$('#map_canvas').trigger('route', '0');
+    $('#map_canvas').trigger('route', '0');
 ```
