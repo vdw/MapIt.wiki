@@ -15,7 +15,7 @@
     $('#map_canvas').trigger('show', '1');
 ```
 
-### The "_hide___all_" event
+### The "_hide all_" event
 * Hide all markers of "locations"
 * options: -
 
