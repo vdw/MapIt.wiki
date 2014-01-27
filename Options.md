@@ -33,3 +33,13 @@ $('#map_canvas').mapit({
   ]
 });
 ```
+
+### "_latitude_" option
+* Set the latitude of the map
+* options: _coord_
+    
+```javascript
+$('#map_canvas').mapit({
+	latitude: 37.970996
+});
+```
