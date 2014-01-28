@@ -40,7 +40,7 @@ $('#map_canvas').mapit({
     
 ```javascript
 $('#map_canvas').mapit({
-	latitude: 37.970996
+  latitude: 37.970996
 });
 ```
 
@@ -50,7 +50,7 @@ $('#map_canvas').mapit({
     
 ```javascript
 $('#map_canvas').mapit({
-	longitude:   23.730542
+  longitude: 23.730542
 });
 ```
 
@@ -60,7 +60,7 @@ $('#map_canvas').mapit({
     
 ```javascript
 $('#map_canvas').mapit({
-	zoom:        16
+  zoom: 16
 });
 ```
 
@@ -70,6 +70,6 @@ $('#map_canvas').mapit({
     
 ```javascript
 $('#map_canvas').mapit({
-	type:        'ROADMAP'
+  type: 'ROADMAP'
 });
 ```
