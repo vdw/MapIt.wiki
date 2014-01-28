@@ -107,3 +107,13 @@ $('#map_canvas').mapit({
   longitude: 23.730542
 });
 ```
+
+### "_icon_" option
+* Set the icon of the main marker
+* options: _image filename_
+    
+```javascript
+$('#map_canvas').mapit({
+  icon: 'images/marker_red.png'
+});
+```
