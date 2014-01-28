@@ -43,3 +43,33 @@ $('#map_canvas').mapit({
 	latitude: 37.970996
 });
 ```
+
+### "_longitude_" option
+* Set the longitude of the map
+* options: _coord_
+    
+```javascript
+$('#map_canvas').mapit({
+	longitude:   23.730542
+});
+```
+
+### "_zoom_" option
+* Set the zoom level of the map
+* options: _number_
+    
+```javascript
+$('#map_canvas').mapit({
+	zoom:        16
+});
+```
+
+### "_type_" option
+* Set the map type
+* options: _ROADMAP, SATELLITE, HYBRID, TERRAIN_
+    
+```javascript
+$('#map_canvas').mapit({
+	type:        'ROADMAP'
+});
+```
