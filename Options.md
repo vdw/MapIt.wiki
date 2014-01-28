@@ -34,6 +34,8 @@ $('#map_canvas').mapit({
 });
 ```
 
+## General map options
+
 ### "_latitude_" option
 * Set the latitude of the map
 * options: _coord_
@@ -71,5 +73,37 @@ $('#map_canvas').mapit({
 ```javascript
 $('#map_canvas').mapit({
   type: 'ROADMAP'
+});
+```
+
+### "_scrollwheel_" option
+* Enable/disable zoom by mouse wheel
+* options: _true, false_
+    
+```javascript
+$('#map_canvas').mapit({
+  scrollwheel: false
+});
+```
+
+## Marker options
+
+### "_latitude_" option
+* Set the latitude of the main map
+* options: _coord_
+    
+```javascript
+$('#map_canvas').mapit({
+  latitude: 37.970996
+});
+```
+
+### "_longitude_" option
+* Set the longitude of the main map
+* options: _coord_
+    
+```javascript
+$('#map_canvas').mapit({
+  longitude: 23.730542
 });
 ```
